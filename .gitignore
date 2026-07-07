@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+.bin/
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# Local Data and Temporary Files
+data/extracted/
+data/synthetic/
+data/temp/
+data/reports/
+data/patient_records.db
+data/*.zip
+data/*.tmp
+
+# Streamlit
+.streamlit/
